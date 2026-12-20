@@ -97,11 +97,7 @@
       k: ['FastAPI', 'Python', 'Pydantic', 'SQLAlchemy', 'MySQL / SQLite', 'Vanilla JS', 'Tailwind CSS', 'Chart.js', 'jsPDF', 'JWT', 'Argon2id'],
       h: 'Backend-enforced RBAC via JWT claims: Staff view records and adjust stock; Admins manage inventory and approve or reject vouchers. Decimal-precision arithmetic rounded to 2 places for GST and voucher totals. Daily observed valuation snapshots preserve accurate historical analytics.',
       d: { note: 'Seed data loads on startup. Admin has full management and exports; Staff has restricted permissions.', rows: [['Admin user', 'admin'], ['Admin pass', 'Vectra@2026'], ['Staff user', 'staff'], ['Staff pass', 'Staff@2026']] } },
-<<<<<<< HEAD
-    { n: '04', c: AI, t: 'DrivePulse', s: 'Vehicle Leasing & Fleet Optimization (in-progress capstone)', u: GH,
-=======
     { n: '04', c: AI, t: 'GoSphere', s: 'Vehicle Leasing & Fleet Optimization (in-progress capstone)', u: GH,
->>>>>>> e699b6a (seccond)
       o: 'Full-stack mobility and fleet optimization platform tailored for India with ML-driven vehicle recommendations and demand forecasting.',
       p: 'Bridges consumer vehicle leasing and operator fleet utilization with Indian compliance workflows, transparent damage rules, and predictive demand modeling.',
       f: ['Chauffeur and self-drive booking modes, Standard and Luxury tiers, hub pickup or doorstep delivery.', 'Weekly holiday leasing slabs, pre-lease KYC and terms verification.', '360-degree interior/exterior vehicle viewer and a tourist bus operator marketplace.'],
@@ -301,11 +297,8 @@
     if (en.isIntersecting) { en.target.classList.add('in'); rv.unobserve(en.target); }
   }), { threshold: 0.1 });
   items.forEach((it) => rv.observe(it.li));
-<<<<<<< HEAD
-=======
   /* safety net: never leave visible rows hidden if the observer is slow */
   setTimeout(() => items.forEach((it) => { if (it.li.getBoundingClientRect().top < innerHeight) it.li.classList.add('in'); }), 1500);
->>>>>>> e699b6a (seccond)
 
   requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('ready')));
   root.classList.add('ready');
